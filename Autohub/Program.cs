@@ -1,28 +1,25 @@
-using Microsoft.EntityFrameworkCore;
-using System.Text.Json.Serialization;
+﻿using Microsoft.EntityFrameworkCore;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container
-builder.Services.AddControllers()
-    .AddJsonOptions(options =>
-    {
-        options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
-    });
-
+builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-// Register DbContext
-builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseInMemoryDatabase("CustomerDb"));
 
-// CORS Policy
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseInMemoryDatabase("VehiclePartsDb"));
+
+
+builder.Services.AddScoped<ICustomerService, CustomerService>();
+
+
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll", policy =>
     {
-        policy.AllowAnyOrigin()
+        policy.WithOrigins("http://localhost:5173") 
               .AllowAnyMethod()
               .AllowAnyHeader();
     });
@@ -34,14 +31,13 @@ if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI();
+    app.UseDeveloperExceptionPage();
 }
 
-// Middleware
-app.UseCors("AllowAll");
+app.UseHttpsRedirection();
+app.UseCors("AllowAll");  
 app.UseAuthorization();
 
 app.MapControllers();
-
-
 
 app.Run();

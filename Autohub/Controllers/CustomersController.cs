@@ -1,75 +1,66 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
 [ApiController]
-[Route("api/customers")]
+[Route("api/[controller]")]
 public class CustomersController : ControllerBase
 {
-    private readonly AppDbContext _context;
+    private readonly ICustomerService _customerService;
 
-    public CustomersController(AppDbContext context)
+    public CustomersController(ICustomerService customerService)
     {
-        _context = context;
+        _customerService = customerService;
     }
 
-    // ✅ GET ALL CUSTOMERS WITH VEHICLES
-    [HttpGet]
-    public async Task<IActionResult> GetCustomers()
-    {
-        // fetch customers from database
-        var customers = await _context.Customers
-            .Include(c => c.Vehicles)
-            .ToListAsync();
-
-        return Ok(customers);
-    }
-
-    // ✅ REGISTER CUSTOMER WITH VEHICLE
+    /// <summary>
+    /// Register a new customer with their first vehicle
+    /// </summary>
     [HttpPost]
-    public async Task<IActionResult> RegisterCustomer([FromBody] Customer customer)
+    [ProducesResponseType(typeof(CustomerResponseDto), StatusCodes.Status201Created)]
+    [ProducesResponseType(StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(StatusCodes.Status409Conflict)]
+    public async Task<IActionResult> CreateCustomer([FromBody] CustomerCreateDto dto)
     {
-        // store data in database
-        _context.Customers.Add(customer);
-        await _context.SaveChangesAsync();
+        if (!ModelState.IsValid)
+            return BadRequest(ModelState);
 
-        return Ok(new
+        try
         {
-            message = "Customer registered successfully",
-            id = customer.Id
-        });
-    }
-
-    // ✅ GET CUSTOMER BY ID (WITH VEHICLES)
-    [HttpGet("{id}")]
-    public async Task<IActionResult> GetCustomer(int id)
-    {
-        // fetch customer by id from database
-        var customer = await _context.Customers
-            .Include(c => c.Vehicles)
-            .FirstOrDefaultAsync(c => c.Id == id);
-
-        if (customer == null)
-        {
-            return NotFound(new { message = "Customer not found" });
+            var created = await _customerService.CreateCustomerAsync(dto);
+            return CreatedAtAction(nameof(GetCustomerById), new { id = created.Id }, created);
         }
-
-        return Ok(customer);
+        catch (InvalidOperationException ex)
+        {
+            return Conflict(new { message = ex.Message });
+        }
     }
 
-    // ✅ SEARCH CUSTOMERS (NAME / PHONE / VEHICLE NUMBER)
-    [HttpGet("search")]
-    public async Task<IActionResult> Search([FromQuery] string term)
+    /// <summary>
+    /// Get customer details by ID including vehicles and service history
+    /// </summary>
+    [HttpGet("{id}")]
+    [ProducesResponseType(typeof(CustomerResponseDto), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<IActionResult> GetCustomerById(int id)
     {
-        // search from database
-        var customers = await _context.Customers
-            .Include(c => c.Vehicles)
-            .Where(c =>
-                c.Name.Contains(term) ||
-                c.Phone.Contains(term) ||
-                c.Vehicles.Any(v => v.VehicleNumber.Contains(term))
-            )
-            .ToListAsync();
+        try
+        {
+            var customer = await _customerService.GetCustomerByIdAsync(id);
+            return Ok(customer);
+        }
+        catch (KeyNotFoundException ex)
+        {
+            return NotFound(new { message = ex.Message });
+        }
+    }
 
-        return Ok(customers);
+    /// <summary>
+    /// Search customers by name, email, phone, or vehicle plate
+    /// </summary>
+    [HttpGet("search")]
+    [ProducesResponseType(typeof(List<CustomerResponseDto>), StatusCodes.Status200OK)]
+    public async Task<IActionResult> SearchCustomers([FromQuery] string query)
+    {
+        var results = await _customerService.SearchCustomersAsync(query);
+        return Ok(results);
     }
 }

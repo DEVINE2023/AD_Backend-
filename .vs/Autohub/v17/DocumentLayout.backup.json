@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\source\\repos\\Autohub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\autohub.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\autohub.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\dtos\\customercreatedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\dtos\\customercreatedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\dtos\\customerresponcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\dtos\\customerresponcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\models\\servicehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\models\\servicehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|c:\\users\\pc\\source\\repos\\autohub\\autohub\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E346C168-2F85-4ACF-8A4F-84C3BF61756A}|Autohub\\Autohub.csproj|solutionrelative:autohub\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 305,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Autohub\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\appsettings.Development.json",
+              "RelativeToolTip": "Autohub\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T17:48:18.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Autohub\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Autohub\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAhwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T12:32:48.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Autohub\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Models\\Customer.cs",
+              "RelativeToolTip": "Autohub\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:48:38.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Autohub\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Autohub\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T16:25:46.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Program.cs",
+              "RelativeDocumentMoniker": "Autohub\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Program.cs",
+              "RelativeToolTip": "Autohub\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAWwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:52:12.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\appsettings.json",
+              "RelativeDocumentMoniker": "Autohub\\appsettings.json",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\appsettings.json",
+              "RelativeToolTip": "Autohub\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T17:48:23.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Autohub",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Autohub.csproj",
+              "RelativeDocumentMoniker": "Autohub\\Autohub.csproj",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Autohub.csproj",
+              "RelativeToolTip": "Autohub\\Autohub.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-11T16:23:40.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Autohub\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Autohub\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAANjMzMzP7vxsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:49:09.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerCreateDtos.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\DTOs\\CustomerCreateDtos.cs",
+              "RelativeDocumentMoniker": "Autohub\\DTOs\\CustomerCreateDtos.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\DTOs\\CustomerCreateDtos.cs",
+              "RelativeToolTip": "Autohub\\DTOs\\CustomerCreateDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T09:30:44.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerResponceDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\DTOs\\CustomerResponceDto.cs",
+              "RelativeDocumentMoniker": "Autohub\\DTOs\\CustomerResponceDto.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\DTOs\\CustomerResponceDto.cs",
+              "RelativeToolTip": "Autohub\\DTOs\\CustomerResponceDto.cs",
+              "ViewState": "AgIAAAMAAAC4mZmZmfk3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T16:11:53.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServiceHistory.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Models\\ServiceHistory.cs",
+              "RelativeDocumentMoniker": "Autohub\\Models\\ServiceHistory.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Models\\ServiceHistory.cs",
+              "RelativeToolTip": "Autohub\\Models\\ServiceHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T09:30:27.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Autohub\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\Autohub\\Autohub\\Models\\Vehicle.cs",
+              "RelativeToolTip": "Autohub\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:48:54.938Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 95,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
